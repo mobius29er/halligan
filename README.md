@@ -273,6 +273,9 @@ Run `halligan graders` for the full list:
 Severity is weighted in scoring (`critical` = 8× `low`), and any critical
 failure exits with code **2** so CI stops the build.
 
+Who acts on that exit code, and why a green run is only advisory, is in
+[`GOVERNANCE.md`](https://github.com/mobius29er/halligan/blob/main/GOVERNANCE.md).
+
 ---
 
 ## Age safety
